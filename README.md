@@ -9,5 +9,6 @@
 | 04 | 텍스트 입력하기 | heading, p, br, blockquote, strong_b, em-i, sub_sup_ins_del |
 | 04 | 목록 만들기 | ol, ul, dl |
 | 04 | 표 만들기 | table, tableEx |
+| 04 | 마무리 문제 | quiz-1, quiz-2 |
 
 - 도구: VS Code, Chrome
